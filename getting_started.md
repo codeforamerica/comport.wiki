@@ -16,8 +16,9 @@ It is highly recommended that you use use [virtualenv](https://readthedocs.org/p
 After you've created your python 3 virtualenv and activated it. Run the following:
 
 ```bash
+mkdir comport
+cd comport
 git clone git@github.com:codeforamerica/comport.git
-# create the 'comport' database
 psql -c 'create database comport;'
 pip install -r requirements.txt
 pip install -r requirements/dev.txt
