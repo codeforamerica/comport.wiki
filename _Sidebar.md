@@ -2,4 +2,4 @@
 
 _Development_
 * [[Getting Started|getting_started]]
-* [[Getting Data|getting_data]]
+* [[Getting Test Data|getting_data]]
