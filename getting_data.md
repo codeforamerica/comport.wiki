@@ -4,7 +4,7 @@ Two targets for adding data into the app are included in `manage.py`
 
 ### `load_test_data`
 
-`load_test_data` looks for csv's at the following hard coded paths:
+`load_test_data` looks for csv's at the following hard coded paths (relative to the project directory):
 * `data/testdata/complaints/complaints.csv`
 * `data/testdata/uof/uof.csv`
 * `data/testdata/ois/ois.csv`
