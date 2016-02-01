@@ -6,4 +6,4 @@
 1. Selecting one of those will take you to the appropriate page to insert that information
 1. For Demographics, race names must be the same between the City and Department
 1. To update a value delete the corresponding existing one and reenter it
-1. NOTE: Changes are immediate and public
+1. **NOTE: Changes are immediate and public**
