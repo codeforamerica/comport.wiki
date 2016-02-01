@@ -26,4 +26,5 @@ python manage.py db upgrade
 python manage.py server
 ```
 
+If you see the flask development server running and the splash page at `localhost:5000` you're good!
 
