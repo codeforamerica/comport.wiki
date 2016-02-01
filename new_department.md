@@ -1,4 +1,4 @@
-# I want to add a new Department
+# I want to add a new Department:
 1. Login as an admin at www.projectcomport.org/login
 1. Go to https://www.projectcomport.org/admin/department/new
 1. Fill in the two name fields, 
@@ -9,4 +9,4 @@
 1. Find the new department and click edit
 1. On the department page click Activate button
 1. You’ll be given the username and password that should be used when a script pushes data to the app
-1. **NOTE: This is the only time this information is visible**
+1. **NOTE: This is the only time this information is visible** so make sure you make note of it
