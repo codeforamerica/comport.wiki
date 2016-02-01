@@ -8,12 +8,7 @@ It is highly recommended that you use use [virtualenv](https://readthedocs.org/p
 
 ## Installation and Bootup
 
-
-#### Installation and setup
-
-##### Quick local installation
-
-After you've created your python 3 virtualenv and activated it. Run the following:
+After you've created your python 3 virtualenv and activated it, run the following:
 
 ```bash
 mkdir comport
