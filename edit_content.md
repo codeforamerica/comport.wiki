@@ -1,4 +1,5 @@
 I want to edit some content on my department’s page:
+
 1. Login as an user that has access to the department at www.projectcomport.org/login
 1. Go to the department dashboard (this should auto direct on login to the user’s first department, an admin will need to share links if the user is set up for more than one department)
 1. On the left are the 4 main pages currently: the Index and pages for each dataset
