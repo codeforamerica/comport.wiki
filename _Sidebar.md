@@ -2,5 +2,4 @@
 
 _Development_
 * [[Getting Started|getting_started]]
-* Modules
-    * [[Admin|admin]]
+* [[Getting Data|getting_data]]
