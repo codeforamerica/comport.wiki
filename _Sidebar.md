@@ -2,4 +2,5 @@
 
 _Development_
 * [[Getting Started|getting_started]]
-* [[Modules|modules]]
+* Modules
+    * [[Admin|admin]]
