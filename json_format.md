@@ -116,3 +116,53 @@ The incoming (i.e. source system to Comport) JSON schema for each data set follo
 ]
 }
 ```
+## Officer Involved Shooting
+```
+{
+  'data': [
+    {
+      'officerYearsOfService': 27,
+      'beat': 'Off Duty',
+      'residentAge': '68',
+      'officerSex': 'Female',
+      'precinct': 'Detective Bureau',
+      'shift': 'Auto Theft Unit',
+      'division': 'Investigative Division',
+      'officerCondition': 'taser strike',
+      'officerAge': '49',
+      'residentRace': 'Unknown',
+      'officerWeaponUsed': 'Personal Shotgun',
+      'officerRace': 'White',
+      'disposition': 'Unfounded/Unwarranted',
+      'residentCondition': 'Minor Scrapes',
+      'serviceType': 'Arresting',
+      'occuredDate': '2014-02-22 0:0:00',
+      'residentWeaponUsed': 'Suspect - Unarmed',
+      'officerIdentifier': '55SZYKNQNC',
+      'residentSex': None,
+      'opaqueId': 'C3HZ2 CZAK'
+    },
+    {
+      'officerYearsOfService': 11,
+      'beat': 'X24 Zone',
+      'residentAge': '40',
+      'officerSex': None,
+      'precinct': 'First Precinct',
+      'shift': 'C Shift',
+      'division': 'Operational Division',
+      'officerCondition': 'head injury',
+      'officerAge': '49',
+      'residentRace': 'Bi-Racial',
+      'officerWeaponUsed': 'IMPD - Patrol Rifle',
+      'officerRace': 'Bi-Racial',
+      'disposition': 'Not within Policy',
+      'residentCondition': 'Small cut on nose',
+      'serviceType': 'Interviewing',
+      'occuredDate': '2015-12-14 0:0:00',
+      'residentWeaponUsed': 'Suspect - Rifle',
+      'officerIdentifier': '3ZK W8VK3F',
+      'residentSex': 'Male',
+      'opaqueId': 'HYROCGSL1B'
+    }
+  ]
+}
