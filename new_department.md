@@ -2,9 +2,9 @@
 1. Login as an admin at www.projectcomport.org/login
 1. Go to https://www.projectcomport.org/admin/department/new
 1. Fill in the two name fields, 
-1. Department Name is the long form that will appear in Page Titles and the like
-1. Department Short Name is used for urls and should be an acronym 
-1. Both of these must be unique 
+    1. Department Name is the long form that will appear in Page Titles and the like
+    1. Department Short Name is used for urls and should be an acronym 
+    1. Both the Name and the Short Name must be unique 
 1. Go to the admin dashboard  www.projectcomport.org/admin
 1. Find the new department and click edit
 1. On the department page click Activate button
