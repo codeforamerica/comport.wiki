@@ -5,164 +5,97 @@ The incoming (i.e. source system to Comport) JSON schema for each data set follo
 ## Complaints
 ```
 {
-  'data': [
-    {
-      'occuredDate': '2015-04-08 0:0:00',
-      'officerYearsOfService': 42,
-      'officerSex': None,
-      'disposition': None,
-      'officerIdentifier': '8W 7KN FNW',
-      'residentAge': '15',
-      'beat': 'Evenings',
-      'shift': 'Night Beats',
-      'residentRace': 'White',
-      'division': 'Operational Division',
-      'allegationType': 'Off-Duty Employment',
-      'precinct': 'Second Precinct',
-      'opaqueId': '0 AL2CH85C',
-      'allegation': 'Working type of ODE prohibited by general order',
-      'officerAge': '29',
-      'officerRace': 'Bi-Racial',
-      'residentSex': None,
-      'source': 'CPCO (Formal)',
-      'serviceType': 'Restraining'
-    },
-    {
-      'occuredDate': '2014-01-03 0:0:00',
-      'officerYearsOfService': 43,
-      'officerSex': 'Male',
-      'disposition': 'Partially Sustained',
-      'officerIdentifier': '40XOKWX WX',
-      'residentAge': '18',
-      'beat': 'X21 Zone',
-      'shift': 'C Shift',
-      'residentRace': 'White ',
-      'division': 'Operational Division',
-      'allegationType': 'Substandard Performance',
-      'precinct': 'Fourth Precinct',
-      'opaqueId': 'A JVI2LFB7',
-      'allegation': 'Failure to properly investigate crash',
-      'officerAge': '40',
-      'officerRace': 'Unknown',
-      'residentSex': None,
-      'source': 'CPCO (Informal)',
-      'serviceType': 'Call for Service'
-    }
-  ]
+    'data': [
+        {
+            'opaqueId': 'd716e65e8efa304d7b80a36bbd55f664',
+            'serviceType': 'Restraining'
+            'source': 'CPCO (Formal)',
+            'occuredDate': '2015-04-08 0:0:00',
+            'division': 'Operational Division',
+            'precinct': 'Second Precinct',
+            'shift': 'Night Beats',
+            'beat': 'Evenings',
+            'allegationType': 'Off-Duty Employment',
+            'allegation': 'Working type of ODE prohibited by general order',
+            'disposition': None,
+            'residentRace': 'White',
+            'residentSex': None,
+            'residentAge': '15',
+            'officerIdentifier': '90607ab31c2114e987f7e458680a8f15',
+            'officerRace': 'Bi-Racial',
+            'officerSex': None,
+            'officerAge': '29',
+            'officerYearsOfService': 42,
+        }
+    ]
 }
 ```
 
 ## Use of Force
 ```
-'data': [
-  {
-    'officerYearsOfService': 7,
-    'beat': 'X28 Zone',
-    'residentAge': '16',
-    'officerSex': None,
-    'shift': 'B Shift',
-    'division': 'Operational Division',
-    'useOfForceReason': 'Fleeing',
-    'officerAge': '49',
-    'residentRace': 'White ',
-    'residentHospitalized': False,
-    'residentCondition': 'tazer probes',
-    'serviceType': 'Arresting',
-    'disposition': 'Withdrawn',
-    'residentWeaponUsed': '',
-    'opaqueId': ' R3M0PU3EJ',
-    'arrestMade': None,
-    'officerInjured': True,
-    'officerHospitalized': False,
-    'officerForceType': 'Less Lethal-BPS Gas',
-    'officerCondition': 'Abrasions',
-    'residentInjured': None,
-    'officerRace': 'White ',
-    'precinct': 'First Precinct',
-    'occuredDate': '2014-11-14 0:0:00',
-    'arrestCharges': 'Violation of Protective Order (M)',
-    'officerIdentifier': 'ZFFCD1WW79',
-    'residentSex': 'Female'
-  },
-  {
-    'officerYearsOfService': 20,
-    'beat': 'Days',
-    'residentAge': '58',
-    'officerSex': 'Male',
-    'shift': 'Auto Theft Unit',
-    'division': 'Operational Division',
-    'useOfForceReason': 'Non-Compliant',
-    'officerAge': '28',
-    'residentRace': 'White ',
-    'residentHospitalized': True,
-    'residentCondition': 'tazer drive stun',
-    'serviceType': None,
-    'disposition': None,
-    'residentWeaponUsed': '',
-    'opaqueId': ' X42E59XIX',
-    'arrestMade': None,
-    'officerInjured': True,
-    'officerHospitalized': None,
-    'officerForceType': 'Handgun',
-    'officerCondition': 'taser probe strike',
-    'residentInjured': None,
-    'officerRace': None,
-    'precinct': 'Detective Bureau',
-    'occuredDate': '2015-12-20 0:0:00',
-    'arrestCharges': 'Operating a Vehicle with a BAC .08% to .15% (M)',
-    'officerIdentifier': 'B O6Z6Q3CN',
-    'residentSex': 'Male'
-  }
-]
+{
+    'data': [
+        {
+            'opaqueId': 'e61040650aeab567fa2ec83a89e8ff4a',
+            'officerAge': '50',
+            'residentHospitalized': False,
+            'precinct': None,
+            'useOfForceReason': 'Assaulting Citizen(s)',
+            'officerSex': 'Male',
+            'residentAge': '40',
+            'division': None,
+            'officerCondition': 'abraisons',
+            'officerYearsOfService': '27',
+            'residentWeaponUsed': 'Suspect - Unarmed',
+            'residentSex': 'Male',
+            'residentRace': 'Bi-Racial',
+            'occuredTime': '',
+            'residentCondition': 'redness and skin damage',
+            'residentInjured': None,
+            'officerRace': 'White ',
+            'shift': None,
+            'occuredDate': '2015-06-26 0:0:00',
+            'officerForceType': 'Body Weight Leverage',
+            'beat': None,
+            'serviceType': None,
+            'arrestMade': True,
+            'arrestCharges': 'Possession of Controlled Substance',
+            'officerInjured': None,
+            'officerIdentifier': 'a571abbed982bb06432c995d4095ed23',
+            'officerHospitalized': None,
+            'disposition': 'Unfounded/Exonerated'
+        }
+    ]
 }
 ```
+
 ## Officer Involved Shooting
 ```
 {
-  'data': [
-    {
-      'officerYearsOfService': 27,
-      'beat': 'Off Duty',
-      'residentAge': '68',
-      'officerSex': 'Female',
-      'precinct': 'Detective Bureau',
-      'shift': 'Auto Theft Unit',
-      'division': 'Investigative Division',
-      'officerCondition': 'taser strike',
-      'officerAge': '49',
-      'residentRace': 'Unknown',
-      'officerWeaponUsed': 'Personal Shotgun',
-      'officerRace': 'White',
-      'disposition': 'Unfounded/Unwarranted',
-      'residentCondition': 'Minor Scrapes',
-      'serviceType': 'Arresting',
-      'occuredDate': '2014-02-22 0:0:00',
-      'residentWeaponUsed': 'Suspect - Unarmed',
-      'officerIdentifier': '55SZYKNQNC',
-      'residentSex': None,
-      'opaqueId': 'C3HZ2 CZAK'
-    },
-    {
-      'officerYearsOfService': 11,
-      'beat': 'X24 Zone',
-      'residentAge': '40',
-      'officerSex': None,
-      'precinct': 'First Precinct',
-      'shift': 'C Shift',
-      'division': 'Operational Division',
-      'officerCondition': 'head injury',
-      'officerAge': '49',
-      'residentRace': 'Bi-Racial',
-      'officerWeaponUsed': 'IMPD - Patrol Rifle',
-      'officerRace': 'Bi-Racial',
-      'disposition': 'Not within Policy',
-      'residentCondition': 'Small cut on nose',
-      'serviceType': 'Interviewing',
-      'occuredDate': '2015-12-14 0:0:00',
-      'residentWeaponUsed': 'Suspect - Rifle',
-      'officerIdentifier': '3ZK W8VK3F',
-      'residentSex': 'Male',
-      'opaqueId': 'HYROCGSL1B'
-    }
-  ]
+    'data': [
+        {
+            'opaqueId': 'f732197d9f28d25396873573e7067629',
+            'officerRace': 'White',
+            'shift': 'Auto Theft Unit',
+            'occuredDate': '2015-08-09 0:0:00',
+            'residentCondition': 'Puncture from Tazer prong',
+            'officerForceType': 'Duty Handgun',
+            'precinct': 'Detective Bureau',
+            'officerSex': 'Female',
+            'serviceType': 'Transporting',
+            'division': 'Investigative Division',
+            'officerAge': '36',
+            'officerCondition': 'pepper spray',
+            'officerYearsOfService': 27,
+            'residentWeaponUsed': 'Suspect - Unarmed',
+            'beat': 'Evenings',
+            'residentSex': 'Male',
+            'residentAge': '26',
+            'officerIdentifier': '5182b3dd18fa4e745678a2f529bf62c7',
+            'residentRace': None,
+            'occuredTime': '',
+            'disposition': 'Sustained'
+        }
+    ]
 }
+```
