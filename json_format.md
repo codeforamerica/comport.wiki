@@ -75,26 +75,26 @@ The incoming (i.e. source system to Comport) JSON schema for each data set follo
     'data': [
         {
             'opaqueId': 'f732197d9f28d25396873573e7067629',
-            'officerRace': 'White',
-            'shift': 'Auto Theft Unit',
-            'occuredDate': '2015-08-09 0:0:00',
-            'residentCondition': 'Puncture from Tazer prong',
-            'officerForceType': 'Duty Handgun',
-            'precinct': 'Detective Bureau',
-            'officerSex': 'Female',
             'serviceType': 'Transporting',
+            'occuredDate': '2015-08-09 0:0:00',
+            'occuredTime': '2015-08-09 12:37:00',
             'division': 'Investigative Division',
-            'officerAge': '36',
-            'officerCondition': 'pepper spray',
-            'officerYearsOfService': 27,
-            'residentWeaponUsed': 'Suspect - Unarmed',
+            'precinct': 'Detective Bureau',
+            'shift': 'Auto Theft Unit',
             'beat': 'Evenings',
+            'disposition': 'Sustained',
+            'residentRace': None,
             'residentSex': 'Male',
             'residentAge': '26',
+            'residentWeaponUsed': 'Suspect - Unarmed',
+            'residentCondition': 'Puncture from Tazer prong',
             'officerIdentifier': '5182b3dd18fa4e745678a2f529bf62c7',
-            'residentRace': None,
-            'occuredTime': '',
-            'disposition': 'Sustained'
+            'officerForceType': 'Duty Handgun',
+            'officerRace': 'White',
+            'officerSex': 'Female',
+            'officerAge': '36',
+            'officerYearsOfService': '27',
+            'officerCondition': 'pepper spray'
         }
     ]
 }
