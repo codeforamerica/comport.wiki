@@ -8,7 +8,7 @@ The incoming (i.e. source system to Comport) JSON schema for each data set follo
     'data': [
         {
             'opaqueId': 'd716e65e8efa304d7b80a36bbd55f664',
-            'serviceType': 'Restraining'
+            'serviceType': 'Restraining',
             'source': 'CPCO (Formal)',
             'occuredDate': '2015-04-08 0:0:00',
             'division': 'Operational Division',
@@ -19,11 +19,11 @@ The incoming (i.e. source system to Comport) JSON schema for each data set follo
             'allegation': 'Working type of ODE prohibited by general order',
             'disposition': None,
             'residentRace': 'White',
-            'residentSex': None,
+            'residentSex': 'Female',
             'residentAge': '15',
             'officerIdentifier': '90607ab31c2114e987f7e458680a8f15',
             'officerRace': 'Bi-Racial',
-            'officerSex': None,
+            'officerSex': 'Male',
             'officerAge': '29',
             'officerYearsOfService': 42,
         }
