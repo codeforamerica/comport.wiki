@@ -1,4 +1,4 @@
-# JSON Format
+# Incoming JSON Format Guide
 
 The incoming (i.e. source system to Comport) JSON schema for each data set follows:
 
