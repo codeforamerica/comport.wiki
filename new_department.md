@@ -7,6 +7,6 @@
     1. Both the Name and the Short Name must be unique 
 1. Go to the admin dashboard  www.projectcomport.org/admin
 1. Find the new department and click edit
-1. On the department page click Activate button
+1. On the department page click _Create An Extractor Account_ button
 1. You’ll be given the username and password that should be used when a script pushes data to the app
 1. **NOTE: This is the only time this information is visible** so make sure you make note of it
